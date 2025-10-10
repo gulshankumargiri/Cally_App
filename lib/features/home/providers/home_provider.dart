@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'home_repository.dart';
+import '../home_Repository/home_repository.dart';
 
 class HomeProvider extends ChangeNotifier {
   final HomeRepository _repo = HomeRepository();
@@ -27,7 +27,7 @@ class HomeProvider extends ChangeNotifier {
     try {
       detail = await _repo.fetchDetail(id);
     } catch (e) {
-      debugPrint("Error: $e");
+      debugPrint("Error not getting any details: $e");
     }
     isLoading = false;
     notifyListeners();

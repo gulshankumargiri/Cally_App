@@ -1,13 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import '../../core/theme/app_colors.dart';
-import '../../core/theme/app_fonts.dart';
-import '../../widgets/primary_button.dart';
-import 'home_provider.dart';
+import '../../../core/theme/app_colors.dart';
+import '../../../core/theme/app_fonts.dart';
+import '../../../widgets/primary_button.dart';
+import '../providers/home_provider.dart';
 
 class DetailScreen extends StatefulWidget {
   final String id;
-
   const DetailScreen({super.key, required this.id});
 
   @override
@@ -18,6 +17,7 @@ class _DetailScreenState extends State<DetailScreen> {
   @override
   void initState() {
     super.initState();
+    print("details me : ${widget.id}");
     WidgetsBinding.instance.addPostFrameCallback((_) {
       context.read<HomeProvider>().loadDetail(widget.id);
     });

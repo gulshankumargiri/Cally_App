@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import '../../core/routes.dart';
-import '../../core/theme/app_colors.dart';
-import '../../core/theme/app_fonts.dart';
+import '../../../core/routes.dart';
+import '../../../core/theme/app_colors.dart';
+import '../../../core/theme/app_fonts.dart';
 
 class AppDrawer extends StatelessWidget {
   const AppDrawer({super.key});

@@ -1,6 +1,7 @@
+import 'package:cally_app/core/theme/app_colors.dart';
+import 'package:cally_app/core/theme/app_fonts.dart';
 import 'package:flutter/material.dart';
-import '../../core/theme/app_colors.dart';
-import '../../core/theme/app_fonts.dart';
+
 
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});

@@ -6,6 +6,7 @@ import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_fonts.dart';
 import '../../widgets/primary_button.dart';
 import '../../widgets/input_field.dart';
+import '../home/screens/initial_page.dart';
 import 'auth_provider.dart';
 
 class LoginScreen extends StatefulWidget {
@@ -40,12 +41,9 @@ class _LoginScreenState extends State<LoginScreen> {
     if (!mounted) return;
 
     if (result['success'] == true && authProvider.userId != null) {
-      Navigator.pushNamedAndRemoveUntil(
-        context,
-        Routes.dashboard,
-            (route) => false,
-        arguments: authProvider.userId,
-      );
+      Navigator.push(context, MaterialPageRoute(builder: (context)=>InitialPage(userId: authProvider.userId.toString())));
+
+
     } else {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(

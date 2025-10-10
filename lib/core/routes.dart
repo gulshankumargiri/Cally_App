@@ -3,11 +3,11 @@ import 'package:cally_app/features/auth/login_screen.dart';
 import 'package:cally_app/features/auth/register_screen.dart';
 import 'package:cally_app/features/auth/send_otp_screen.dart';
 import 'package:cally_app/features/auth/verify_otp_screen.dart';
-import 'package:cally_app/features/home/dashboard_screen.dart';
-import 'package:cally_app/features/home/detail_screen.dart';
-import 'package:cally_app/features/home/profile_screen.dart';
-import 'package:cally_app/features/home/settings_screen.dart';
-import 'package:cally_app/features/home/graph_screen.dart';
+import 'package:cally_app/features/home/screens/dashboard_screen.dart';
+import 'package:cally_app/features/home/screens/detail_screen.dart';
+import 'package:cally_app/features/home/screens/graph_screen.dart';
+import 'package:cally_app/features/home/screens/profile_screen.dart';
+import 'package:cally_app/features/home/screens/settings_screen.dart';
 import 'package:flutter/material.dart';
 
 import '../widgets/otp_field.dart';
@@ -40,7 +40,6 @@ class AppRouter {
         final String phone = settings.arguments as String;
         return MaterialPageRoute(builder: (_) =>  VerifyOtpScreen(phoneNumber:phone ));
       case Routes.dashboard:
-      // 👇 yahan tumhe userId API se milega toh usko settings.arguments ke through pass karo
         final userId = settings.arguments as String;
         return MaterialPageRoute(
             builder: (_) => DashboardScreen(userId: userId));

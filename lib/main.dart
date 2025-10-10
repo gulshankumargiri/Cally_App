@@ -1,4 +1,4 @@
-import 'package:cally_app/features/home/home_provider.dart';
+import 'package:cally_app/features/home/providers/home_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'core/routes.dart';
